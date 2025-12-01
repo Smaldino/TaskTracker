@@ -1,0 +1,55 @@
+body{
+  font-family: 'Arial', sans-serif;
+  font-size: 15px;
+  background: darkslategray;
+}
+
+h1{
+  color: black;
+  text-align: center;
+}
+
+button{
+  font-size: 15px;
+  padding: 5px 10px;
+  margin-left: 10px;
+  color: white;
+  border: solid;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-button{
+  background-color: darkgreen;
+}
+.delete-button{
+  background-color: darkred;
+}
+
+.input-container{
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+}
+
+input{
+  font-family: 'Arial', sans-serif;
+  font-size: 15px;
+  padding: 5px 10px;
+  border: 1px solid black;
+  border-radius: 4px;
+}
+
+.task-container{
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  margin: 5px 0px;
+  gap: 5px 0px;
+}
+
+.js-task-info{
+  background-color: white;
+  padding: 5px 10px;
+
+  border: 1px solid black;
+  border-radius: 4px;
+}
